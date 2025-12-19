@@ -1,0 +1,7 @@
+{
+  "name": "Sentinel AI Attendance",
+  "description": "A futuristic, AI-powered automated attendance system with real-time tracking and premium UI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
